@@ -20,6 +20,8 @@ I enjoy problem solving. Currently learning front-end with React and TypeScript 
 
 ![React](https://img.shields.io/badge/React-61DAFB?&style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=000000)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?&style=for-the-badge&logo=typescript&logoColor=3178C6&labelColor=000000)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=FFFFFF&labelColor=000000)
+
 
 <hr><div align="center">
 
