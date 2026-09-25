@@ -1,9 +1,9 @@
 <div align="center">
 <h1>Hi, I'm Finley Griffiths</h1> 
-<h3>1st year <b>Bsc in Computer Science</b> at University of Auckland</h3>
+<h3>1st year <u>Computer Science</u> student at University of Auckland</h3>
 <h4>Software Development / Cyber Security</h4>
 
-I enjoy problem solving. Currently learning front-end with React and TypeScript before exploring back-end & full stack.<br><br>
+I enjoy problem solving. Currently grinding Neetcode 150.<br><br>
 <b>🥈 2nd Place @</b> <a href="https://github.com/finley-griffiths/UOACSxDEVS-Hackathon-2026">DEVS x UOACS Hackathon</a> 2026  |  <b>🥉 3rd Place @</b> <a href="https://github.com/finley-griffiths/DEVSxSESA-Beginners-Hackathon-2026">UOACS x SESA Beginners Hackathon</a> 2026
 </div>
 <hr>
