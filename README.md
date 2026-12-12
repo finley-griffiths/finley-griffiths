@@ -1,6 +1,6 @@
 <div align="center">
 <h1>Hi, I'm Finley Griffiths</h1> 
-<h3>1st year <u>Computer Science</u> student at University of Auckland</h3>
+<h3>2nd year <u>Computer Science</u> student at University of Auckland</h3>
 <h4>Software Development / Cyber Security</h4>
 
 I enjoy problem solving. Currently grinding Neetcode 150.<br><br>
