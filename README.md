@@ -26,7 +26,6 @@ I enjoy problem solving. Doing Neetcode 150 and full-stack.<br><br>
 <hr><div align="center">
 
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=fff&labelColor=000000)](https://linkedin.com/in/finley-griffiths)
-[![LeetCode](https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=FFA116&labelColor=000000)](https://leetcode.com/u/finley-griffiths/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://github.com/finley-griffiths)
 </div>
 
